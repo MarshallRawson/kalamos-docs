@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Features &amp; Platforms — Kalamos</title>
+  <meta name="description" content="What Kalamos does and where it runs — a feature and platform matrix across iPad, iPhone, Android, macOS, and Linux, plus the web roadmap.">
+  <link rel="icon" href="assets/reed.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="/"><img src="assets/reed.svg" alt="">Kalamos</a>
+      <div class="nav-links">
+        <a href="/guide.html">Guide</a>
+        <a href="/features.html" class="active">Features</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/app/">Web&nbsp;app</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wide">
+    <h1>Features &amp; Platforms</h1>
+    <p class="lead">A map of what Kalamos does and where it runs.</p>
+
+    <p><strong>Platforms:</strong> iOS / iPadOS, Android, macOS, and Linux are supported
+      today. Windows is intended but not yet available; a browser version is
+      <a href="/app/">on the roadmap</a>.</p>
+
+    <div class="legend">
+      <span>✅ Implemented &amp; expected to work</span>
+      <span>⚠️ Implemented, verification on that device ongoing</span>
+      <span>🟡 Partial / known limitation</span>
+      <span>📋 Planned</span>
+      <span>➖ Not applicable</span>
+    </div>
+
+    <h2>Bible reading &amp; navigation</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Feature</th><th class="c">iOS/iPad</th><th class="c">Android</th><th class="c">macOS</th><th class="c">Linux</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Bundled offline Bible (public domain)</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Ready on first launch</td></tr>
+        <tr><td>SWORD module reading</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Concordance, lexicon</td></tr>
+        <tr><td>Download modules (CrossWire)</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Needs network</td></tr>
+        <tr><td>API.Bible (bring-your-own-key)</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Online, your key</td></tr>
+        <tr><td>Chapter navigation</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+        <tr><td>Verse context menu</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>e.g. study original language</td></tr>
+        <tr><td>Original-language / word study</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Strong's; shows tapped word + lemma</td></tr>
+        <tr><td>Full-text scripture search</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Matches section headings too</td></tr>
+        <tr><td>Section subheadings</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Kept out of verse text</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Workspace &amp; panes</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Feature</th><th class="c">iOS/iPad</th><th class="c">Android</th><th class="c">macOS</th><th class="c">Linux</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Split panes (multi-pane workspace)</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+        <tr><td>First pane opens as type chooser</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+        <tr><td>Pane types: Scripture / Notes / Notes+Verses / Blank / Document / Search</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+        <tr><td>Open reference reuses / splits a scripture pane</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Notes &amp; rich text</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Feature</th><th class="c">iOS/iPad</th><th class="c">Android</th><th class="c">macOS</th><th class="c">Linux</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Version-agnostic notes</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Travel across translations</td></tr>
+        <tr><td>Rich text (bold / italic / underline / size)</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Selection-based</td></tr>
+        <tr><td>Inline tappable scripture refs</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Tap → open · long-press → new pane</td></tr>
+        <tr><td>Blank pages (type + draw)</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Ink / handwriting</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Feature</th><th class="c">iOS/iPad</th><th class="c">Android</th><th class="c">macOS</th><th class="c">Linux</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Apple Pencil ink + native tool picker</td><td class="c">✅</td><td class="c">➖</td><td class="c">➖</td><td class="c">➖</td><td>Device-verified, high fidelity</td></tr>
+        <tr><td>Pencil auto-detect / draw-mode toggle</td><td class="c">✅</td><td class="c">➖</td><td class="c">➖</td><td class="c">➖</td><td>Pencil draws; finger scrolls/zooms</td></tr>
+        <tr><td>Finger taps / scroll / zoom coexist with drawing</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+        <tr><td>Stylus ink (S Pen, Wacom, desktop)</td><td class="c">➖</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Flutter ink surface</td></tr>
+        <tr><td>Insert writing space between verses</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Ink flows into the gap</td></tr>
+        <tr><td>Ink anchored to verse / note / space</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Stays put as layout reflows</td></tr>
+        <tr><td>Segment-clipping eraser</td><td class="c">⚠️</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Splits strokes, not whole-stroke</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Documents (PDF / scans)</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Feature</th><th class="c">iOS/iPad</th><th class="c">Android</th><th class="c">macOS</th><th class="c">Linux</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Import PDF</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+        <tr><td>Add page images (→ PDF)</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Cross-platform fallback</td></tr>
+        <tr><td>Native document scanner (edge-detect, multi-page)</td><td class="c">⚠️</td><td class="c">⚠️</td><td class="c">➖</td><td class="c">➖</td><td>Camera on iOS / Android</td></tr>
+        <tr><td>Book-page dewarping ("flatten" curled scans)</td><td class="c">⚠️</td><td class="c">➖</td><td class="c">➖</td><td class="c">➖</td><td>On-device, iPad</td></tr>
+        <tr><td>Rendering + zoom / scroll</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+        <tr><td>Selectable text</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+        <tr><td>Native PDF links + tappable scripture refs</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Incl. cross-chapter ranges</td></tr>
+        <tr><td>In-document text search</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Highlight + prev/next</td></tr>
+        <tr><td>Ink &amp; typed text boxes over pages</td><td class="c">⚠️</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">🟡</td><td>On-device positioning being verified</td></tr>
+        <tr><td>OCR → searchable / tappable text on scans</td><td class="c">⚠️</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">📋</td><td>On-device text recognition</td></tr>
+        <tr><td>PDF stored in study (resumable / syncable)</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Library / module management</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Feature</th><th class="c">iOS/iPad</th><th class="c">Android</th><th class="c">macOS</th><th class="c">Linux</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Library sheet (My documents / Browse &amp; download)</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Works offline</td></tr>
+        <tr><td>Install / remove SWORD modules</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+        <tr><td>API.Bible connect + search listings</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Sync &amp; storage</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Feature</th><th class="c">iOS/iPad</th><th class="c">Android</th><th class="c">macOS</th><th class="c">Linux</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Local store, syncable schema</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Notes, ink, PDFs, formatting</td></tr>
+        <tr><td>Encrypted backup + restore (<code>.kalbackup</code>)</td><td class="c">⚠️</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Restore merges, never overwrites</td></tr>
+        <tr><td>Sync — Nextcloud (WebDAV)</td><td class="c">⚠️</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Browser sign-in, no manual token</td></tr>
+        <tr><td>Sync — Google Drive</td><td class="c">⚠️</td><td class="c">🟡</td><td class="c">✅</td><td class="c">✅</td><td>Your app data folder</td></tr>
+        <tr><td>Sync — Dropbox</td><td class="c">⚠️</td><td class="c">🟡</td><td class="c">✅</td><td class="c">✅</td><td>App folder</td></tr>
+        <tr><td>Sync — OneDrive</td><td class="c">⚠️</td><td class="c">🟡</td><td class="c">✅</td><td class="c">✅</td><td>App folder</td></tr>
+        <tr><td>Translation list syncs + re-download prompt</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>A new device offers to re-fetch</td></tr>
+        <tr><td>Merge same-named studies after sync</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Merge or keep separate</td></tr>
+        <tr><td>Offline device-to-device transport (BLE / LAN)</td><td class="c">📋</td><td class="c">📋</td><td class="c">📋</td><td class="c">📋</td><td>Planned</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Studies &amp; safe deletes</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Feature</th><th class="c">iOS/iPad</th><th class="c">Android</th><th class="c">macOS</th><th class="c">Linux</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Multiple studies (create / switch)</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Shared across panes</td></tr>
+        <tr><td>Rename / delete a study</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Delete cascades its content</td></tr>
+        <tr><td>Delete confirmation dialogs</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td></td></tr>
+        <tr><td>Trash — restore deleted items</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Per-study, kept until emptied</td></tr>
+        <tr><td>Undo snackbar after delete</td><td class="c">✅</td><td class="c">⚠️</td><td class="c">✅</td><td class="c">✅</td><td>Instant recovery</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Study packs</h2>
+    <p>An open study-pack format (reading plans, passages, and prompts) is specified;
+      importing and authoring packs, and scheduling reading plans, are planned features.</p>
+
+    <h2 id="web">Web version (roadmap)</h2>
+    <p>Kalamos is built with Flutter, so a browser build is genuinely possible — and it's
+      in progress. Because the app is aggressively local-first and native-integrated,
+      some parts port straight to the browser and others need real engineering or a
+      different approach:</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Ports cleanly</h3>
+        <p>The multi-pane workspace, typed notes with rich text and tappable references,
+          the scripture reference parser, end-to-end encryption, PDF assembly, and
+          encrypted backup export/restore.</p>
+      </div>
+      <div class="card">
+        <h3>Needs engineering</h3>
+        <p>The on-device database (moving to a browser storage engine), PDF viewing,
+          re-enabling stylus ink in the browser, and a browser-friendly sign-in flow for
+          cloud sync.</p>
+      </div>
+      <div class="card">
+        <h3>Stays native-only</h3>
+        <p>Camera scanning, on-device text recognition, book-page dewarping, and
+          native-fidelity Apple Pencil ink remain best on the installed apps.</p>
+      </div>
+    </div>
+    <p>When the browser version is ready it will live at
+      <a href="/app/">kalamos.bible/app</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Kalamos · Open source</span>
+      <a href="/guide.html">Guide</a>
+      <a href="/features.html">Features</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <span class="sep"></span>
+      <a href="mailto:support@kalamos.bible">support@kalamos.bible</a>
+    </div>
+  </footer>
+</body>
+</html>

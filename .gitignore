@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Editor cruft
+*.swp
+*~
+.vscode/
+
+# Flutter web build output (dropped into app/ at deploy time — see README)
+/app/main.dart.js
+/app/flutter*.js
+/app/assets/
+/app/canvaskit/
+/build/

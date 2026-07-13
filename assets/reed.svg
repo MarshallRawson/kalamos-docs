@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kalamos reed pen">
+  <defs>
+    <linearGradient id="r" x1="12" y1="52" x2="52" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8791f"/>
+      <stop offset="1" stop-color="#9c4a24"/>
+    </linearGradient>
+  </defs>
+  <!-- reed shaft -->
+  <path d="M46.5 9.5c2.6 2.6 2.6 6.8 0 9.4L24.2 41.2l-9.4-9.4L37.1 9.5c2.6-2.6 6.8-2.6 9.4 0z"
+        fill="url(#r)"/>
+  <!-- split nib -->
+  <path d="M14.8 31.8l9.4 9.4-5.9 5.1c-.7.6-1.7.6-2.4-.1l-6.1-6.1c-.7-.7-.7-1.7-.1-2.4z"
+        fill="#5a3416"/>
+  <path d="M12.4 43.9l7.7 7.7-6.6 2.3c-1.9.7-3.7-1.1-3-3z" fill="#2e2a22"
+        opacity=".85"/>
+  <!-- nib slit -->
+  <path d="M17.6 34.6l11.8 11.8" stroke="#faf7f0" stroke-width="1.6"
+        stroke-linecap="round" opacity=".5"/>
+</svg>

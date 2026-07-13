@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Kalamos</title>
+  <meta name="description" content="How Kalamos handles your data: it doesn't. Local-first, no accounts, no tracking, end-to-end encrypted optional sync.">
+  <link rel="icon" href="assets/reed.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="/"><img src="assets/reed.svg" alt="">Kalamos</a>
+      <div class="nav-links">
+        <a href="/guide.html">Guide</a>
+        <a href="/features.html">Features</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html" class="active">Privacy</a>
+        <a href="/app/">Web&nbsp;app</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="muted">Last updated: 13 July 2026</p>
+
+    <div class="callout">
+      <p><strong>The short version.</strong> Kalamos does not have accounts, does not
+        track you, shows no ads, and runs no servers of its own. Your Bible study —
+        notes, handwriting, pages, documents, and reading plans — stays on your device.
+        It only goes over the network when <em>you</em> ask it to, and when it does,
+        it is end-to-end encrypted so that no one but you can read it.</p>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>Kalamos ("the app", "we") is an open-source Bible study application for iPhone,
+      iPad, Android, macOS, and Linux. This policy explains what the app does and does
+      not do with your information.</p>
+
+    <h2>2. Data we collect</h2>
+    <p><strong>None on our side.</strong> Kalamos has no user accounts, no sign-up, and
+      no analytics, telemetry, advertising, or third-party tracking SDKs. We do not
+      operate servers that receive your study data, and we cannot see your notes,
+      handwriting, documents, or activity.</p>
+
+    <h2>3. Data stored on your device</h2>
+    <p>Everything you create lives locally on your device: notes and rich text,
+      handwritten ink, blank pages, imported or scanned documents (PDFs and images),
+      reading plans, downloaded Bible translations and study modules, and app settings.
+      This data never leaves your device unless you use one of the optional features
+      described below.</p>
+
+    <h2>4. Network features you can choose to use</h2>
+    <p>The app only contacts the network for actions you initiate:</p>
+    <ul>
+      <li><strong>Downloading Bible translations &amp; study modules.</strong> When you
+        install a module, the app fetches it from the public repository you selected
+        (for example, the CrossWire SWORD repository). These requests go directly to
+        that repository, subject to its own policies.</li>
+      <li><strong>API.Bible (optional, bring-your-own-key).</strong> If you connect an
+        API.Bible key, translation requests go directly from your device to API.Bible
+        under your key and their terms.</li>
+      <li><strong>Bring-your-own-cloud sync &amp; backup (optional, off by default).</strong>
+        If you enable sync, Kalamos stores your study in <em>your own</em> cloud account —
+        Nextcloud/WebDAV, Google Drive, Dropbox, or OneDrive. See section 5.</li>
+    </ul>
+    <p>If you never download a module, connect a key, or enable sync, the app makes no
+      network requests with your content.</p>
+
+    <h2>5. Optional sync &amp; backup — end-to-end encrypted</h2>
+    <p>When you turn on sync or export an encrypted backup, your data is sealed on your
+      device <em>before</em> it is transmitted, using a passphrase only you hold
+      (Argon2id key derivation with XChaCha20-Poly1305 authenticated encryption). What
+      is stored in your cloud provider is ciphertext. Kalamos has no key, no copy, and
+      no ability to decrypt it. If you lose your passphrase, the data cannot be
+      recovered — by us or anyone else.</p>
+    <p>The cloud provider you choose holds the encrypted files under your account and
+      is governed by <em>their</em> privacy policy. Kalamos is not a party to that
+      storage and receives nothing from it.</p>
+
+    <h2>6. Permissions the app may request</h2>
+    <ul>
+      <li><strong>Camera</strong> — only if you scan a document or add a page from the
+        camera. Images are processed on-device and stored in your study.</li>
+      <li><strong>Files / storage</strong> — to import PDFs, save backups, and open
+        documents you select.</li>
+      <li><strong>Network</strong> — for the optional features in section 4.</li>
+    </ul>
+    <p>The app does not request location, contacts, microphone, or advertising
+      identifiers.</p>
+
+    <h2>7. Children</h2>
+    <p>Kalamos collects no personal information from anyone, including children, and is
+      safe for all ages. It contains no ads, no in-app purchases wired to tracking, and
+      no social features.</p>
+
+    <h2>8. Data sharing &amp; sale</h2>
+    <p>We do not sell, rent, or share your data, because we never receive it in the
+      first place.</p>
+
+    <h2>9. Your control</h2>
+    <p>Because your data is on your device (and, if you enabled it, in your own cloud
+      account), you are in full control: delete studies, documents, or the app to remove
+      the local data, and remove the encrypted files from your cloud account to remove
+      the synced copy.</p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be posted here with a new "last
+      updated" date.</p>
+
+    <h2>11. Contact</h2>
+    <p>Questions about privacy? Email <a href="mailto:support@kalamos.bible">support@kalamos.bible</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Kalamos · Open source</span>
+      <a href="/guide.html">Guide</a>
+      <a href="/features.html">Features</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <span class="sep"></span>
+      <a href="mailto:support@kalamos.bible">support@kalamos.bible</a>
+    </div>
+  </footer>
+</body>
+</html>
