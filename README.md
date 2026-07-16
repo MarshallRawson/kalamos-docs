@@ -98,7 +98,7 @@ web-app placeholder.
 
 ## Before you submit to the app stores
 
-- [ ] Set up email at **support@kalamos.bible** (or replace that address across the
+- [ ] Set up email at **kalamossupport@proton.me** (or replace that address across the
       site with a real one). App Store & Play both require a working support contact.
 - [ ] Give **privacy.html** and **terms.html** a final read for your jurisdiction.
       They accurately describe the app's no-accounts / local-first / E2E-encrypted
